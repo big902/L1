@@ -1,1 +1,2 @@
-print("Abdelrahman")
+Name = "Abdelrahman"
+print(Name)
